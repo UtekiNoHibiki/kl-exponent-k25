@@ -19,6 +19,10 @@ at least x^0.9362964 of the integers below x reach 1.
 
 ## What this does not claim
 
+- Not the first result at k = 25, and not the highest exponent. Yannick Müller published level 25 on 28 July 2026 with exponent 0.93756 and
+  an explicit constant (https://doi.org/10.5281/zenodo.21643795). Y. Ni and X. Yang are cited for k = 23 and 0.9294 (29 August 2026,
+  https://doi.org/10.5281/zenodo.22160968). We found both only after publishing v1.1; this is a separate computation, made without
+  knowledge of theirs, and we have not checked their certificates.
 - We did not re-prove the theorem. We rely on it; our part is the computation and its checking.
 - The constant c_a and "sufficiently large" are not computed here, so the result gives no count at any particular x.
 - It says nothing about cycles or about trajectories that grow without bound, and x^gamma with gamma < 1 is a vanishing fraction of
