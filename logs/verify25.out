@@ -1,0 +1,18 @@
+OK       k25 gamma (13 dp): 0.9362965 == 0.9362965
+OK       k25 Na (coefs.txt, gjp): 300257015784 == 300257015784
+OK       k25 N1: 839885579686 == 839885579686
+OK       k25 N3: 1607213072284 == 1607213072284
+OK       k25 Na < a2*2^40: True == True
+OK       k25 N1 < b1*2^40: True == True
+OK       k25 N3 < b3*2^40: True == True
+OK       k25 A[t] <= 2^40 a2^t for t < 16: True == True
+OK       k25 every stored value < 2^45: True == True
+         k25 smallest one-term lower bound on any c: 217772578
+OK       k25 every c > 0: True == True
+OK       k25 chain sum < 2^128: True == True
+bits of the largest possible chain sum: 125.63
+OK       k25 classes 3^24: 282429536481 == 282429536481
+OK       k25 stored entries 2*3^23/3: 62762119218 == 62762119218
+OK       k25 file bytes (header, 1024 mantissas, anchor, 12-bit words): 95692864979 == 95692864979
+OK       k25 weakest class is 5/64 mod 3^25: 0 == 0
+ALL OK

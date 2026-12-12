@@ -1,0 +1,44 @@
+kernels 64-bit
+klz3 k 25 H 16 on NVIDIA RTX PRO 6000 Blackwell Server Edition: nj 94143178827, stored 62762119218 (94.143 GB as packed 12-bit logs; plain f32 376.573 GB); GPU free 101.39 of 101.97 GB
+anchor raw hash bd2628a2eca0f5c7
+anchor a21.z: k 21, 774840978 entries, log2 [-10.887, 0.000]
+store: FB 10, window log2 v - anchor in [-3.0000, 1.0000), step 2^-10
+ALLOCATED store 94.143 GB, anchor 1.550 GB; GPU free now 5.677 GB; 1.1 s
+warm w.z: k 23, f32, 3486784401 pairs
+start residual log2 [-1.2109, 0.4922], window [-3.0000, 1.0000), outside 0
+start made 48.2 s, hash 8134b312133f99cd
+    cert gamma 0.9366965000 it 1 damped lo 0.967893978 hi 1.910222368 clamps 0 298 s
+    cert gamma 0.9366965000 it 5 damped lo 0.907499025 hi 1.174914642 clamps 0 1215 s
+    cert gamma 0.9366965000 it 10 damped lo 0.953996073 hi 1.034760566 clamps 0 2361 s
+    cert gamma 0.9366965000 it 15 damped lo 0.978186209 hi 1.021086742 clamps 0 3507 s
+    cert gamma 0.9366965000 it 20 damped lo 0.986906237 hi 1.014742047 clamps 3 4653 s
+    cert gamma 0.9366965000 it 25 damped lo 0.992006954 hi 1.012343038 clamps 8 5799 s
+    cert gamma 0.9366965000 it 30 damped lo 0.995073081 hi 1.010973284 clamps 13 6945 s
+    cert gamma 0.9366965000 it 35 damped lo 0.996239781 hi 1.008239497 clamps 18 8091 s
+    cert gamma 0.9366965000 it 40 damped lo 0.996983261 hi 1.005513249 clamps 23 9237 s
+    descending from it 40, clamps so far 23
+    cert gamma 0.9366965000 it 45 down lo 0.997376373 hi 1.005513249 clamps 0 10383 s
+    cert gamma 0.9366965000 it 50 down lo 0.998648824 hi 1.005513249 clamps 0 11529 s
+    cert gamma 0.9366965000 it 55 down lo 0.999325039 hi 1.005513249 clamps 0 12676 s
+    cert gamma 0.9366965000 it 60 down lo 0.999325682 hi 1.005513249 clamps 0 13822 s
+    cert gamma 0.9366965000 it 65 down lo 0.999327930 hi 1.005513249 clamps 0 14968 s
+    cert gamma 0.9366965000 it 70 down lo 0.999330324 hi 1.005513249 clamps 0 16114 s
+    cert gamma 0.9366965000 it 75 down lo 0.999334285 hi 1.005513249 clamps 0 17260 s
+    cert gamma 0.9366965000 it 80 down lo 0.999392858 hi 1.005513249 clamps 0 18406 s
+    all-lo 0.999998807 at it 83
+    all-lo 0.999998807 at it 84
+    cert gamma 0.9366965000 it 85 down lo 1.000000898 hi 1.005513249 clamps 0 20226 s
+    all-lo 0.999998807 at it 85
+    all-lo 0.999998807 at it 86
+    all-lo 0.999998807 at it 87
+    all-lo 0.999998807 at it 88
+    all-lo 0.999998807 at it 89
+    cert gamma 0.9366965000 it 90 down lo 1.000000898 hi 1.005513249 clamps 0 23057 s
+    all-lo 0.999998807 at it 90
+LOWERED the target by 4e-4 to 0.9362965000 at it 90
+    cert gamma 0.9362965000 it 95 down lo 0.997654539 hi 1.005350144 clamps 0 24540 s
+    cert gamma 0.9362965000 it 100 down lo 0.998649631 hi 1.005350144 clamps 0 25686 s
+    cert gamma 0.9362965000 it 105 down lo 0.999327790 hi 1.005350144 clamps 0 26832 s
+    cert gamma 0.9362965000 it 110 down lo 1.000000898 hi 1.005350144 clamps 0 27978 s
+    all-lo 1.000000416 at it 110
+z12a: E0 1, T in [-13089, 471] (log2 x in [-12.7822, 0.4600] before the shift), 0 bad bit patterns

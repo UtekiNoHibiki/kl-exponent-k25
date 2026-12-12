@@ -1,0 +1,30 @@
+OK       k24 windows: 169 == 169
+OK       k24 window numbers 0, 1, ...: True == True
+OK       k24 windows join without gap or overlap: True == True
+OK       k24 the windows cover all Q places: (531441, True) == (531441, True)
+OK       k24 each window checked all its classes: True == True
+OK       k24 classes: 94143178827 == 94143178827
+OK       k24 failing + invalid: 0 == 0
+OK       k24 every window minimum > 0 and equal to BigInt: True == True
+OK       k24 coefficients from gamma in every window: True == True
+OK       k24 file size in every window: True == True
+OK       k24 sck: (94143178827, '0', '0', 'PROVEN') == (94143178827, '0', '0', 'PROVEN')
+         k24 least relative margin: sck +9.5989e-07 at class 31987088927, Neon 9.5989417003e-07
+OK       k24 the two agree as printed: +9.5989e-07 == +9.5989e-07
+OK       k25 windows: 508 == 508
+OK       k25 window numbers 0, 1, ...: True == True
+OK       k25 windows join without gap or overlap: True == True
+OK       k25 the windows cover all Q places: (531441, True) == (531441, True)
+OK       k25 each window checked all its classes: True == True
+OK       k25 classes: 282429536481 == 282429536481
+OK       k25 failing + invalid: 0 == 0
+OK       k25 every window minimum > 0 and equal to BigInt: True == True
+OK       k25 coefficients from gamma in every window: True == True
+OK       k25 file size in every window: True == True
+OK       k25 sck: (282429536481, '0', '0', 'PROVEN') == (282429536481, '0', '0', 'PROVEN')
+         k25 least relative margin: sck +4.9345e-07 at class 98769295565, Neon 4.9344775777e-07
+OK       k25 the two agree as printed: +4.9345e-07 == +4.9345e-07
+OK       k25 damaged copy failing: 3 == 3
+         k25 damaged copy worst relative margin -0.0651
+         k24 (rebuilt file) smallest one-term lower bound on any c: 469530165
+ALL OK

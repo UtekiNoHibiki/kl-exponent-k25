@@ -1,0 +1,1 @@
+k25.z12a k 25 H 16 classes 282429536481 failing 0 least slack +5.557e-13 at class 119149960703 PROVEN 527.40 s

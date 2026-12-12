@@ -1,0 +1,1 @@
+k25.z12a k 25 H 16 classes 282429536481 failing 18 least slack -0.4071 at class 105911076176 REFUSED 532.74 s first failing class 88535040245

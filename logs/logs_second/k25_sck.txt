@@ -1,0 +1,1 @@
+sck k 25 s 7 classes 282429536481 (want 282429536481) failing 0 zero or too large 0 least margin +4.9345e-07 at i 98769295565 PROVEN 5172.4 s, 8756 group reads (565.38 GB), memory 1119 MB (file 251048 MB as f32)

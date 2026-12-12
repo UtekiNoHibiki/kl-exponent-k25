@@ -1,0 +1,2 @@
+  [NVIDIA RTX PRO 6000 Blackwell Server Edition] io 493.21 s, pass1 35.82 s, exceptions 1659291, pass3 0.05 s, K 2284/383, minCp 1043973699, maxCp 24198133055488, r1 classes 94143178827, exact rational +0:2227095989608 / 3645323538884*2^40
+k25.z12a k 25 H 16 classes 282429536481 failing 0 least slack +5.557e-13 at class 119149960703 PROVEN 529.08 s

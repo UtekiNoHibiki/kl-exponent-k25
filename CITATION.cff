@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this certificate or its checkers, please cite it as below."
+title: "A Krasikov-Lagarias exponent at k = 25 for the 3x+1 problem, exactly certified"
+authors:
+  - family-names: Uteki
+    given-names: Peter
+type: dataset
+date-released: 2026-12-12
+version: "1.0"
+license: CC-BY-4.0
+abstract: >-
+  A positive solution of the Krasikov-Lagarias difference-inequality system at level k = 25 for
+  gamma = 1029468888796 / 2^40 = 0.9362965, checked over all 282,429,536,481 classes in exact integers by
+  three programs. With the Krasikov-Lagarias theorem (2003), for all sufficiently large x at least
+  x^0.9362964 of the integers below x reach 1 under the 3x+1 map. Made with Claude (Anthropic) and
+  Gemini 4 Neon. Not refereed.
+keywords:
+  - Collatz conjecture
+  - 3x+1 problem
+  - Krasikov-Lagarias
+  - certificate
+  - exact computation
+references:
+  - type: article
+    authors:
+      - family-names: Krasikov
+        given-names: Ilia
+      - family-names: Lagarias
+        given-names: Jeffrey C.
+    title: "Bounds for the 3x+1 problem using difference inequalities"
+    journal: "Acta Arithmetica"
+    volume: 109
+    year: 2003
