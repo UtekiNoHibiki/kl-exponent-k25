@@ -6,14 +6,15 @@ authors:
     given-names: Peter
 type: dataset
 date-released: 2026-12-12
-version: "1.0"
+version: "1.1"
+doi: 10.5281/zenodo.25117872
 license: CC-BY-4.0
 abstract: >-
   A positive solution of the Krasikov-Lagarias difference-inequality system at level k = 25 for
   gamma = 1029468888796 / 2^40 = 0.9362965, checked over all 282,429,536,481 classes in exact integers by
   three programs. With the Krasikov-Lagarias theorem (2003), for all sufficiently large x at least
   x^0.9362964 of the integers below x reach 1 under the 3x+1 map. Made with Claude (Anthropic) and
-  Gemini 4 Neon. Not refereed.
+  Gemini 4 Neon (Google), whose tests ran in the Antigravity app. Not refereed.
 keywords:
   - Collatz conjecture
   - 3x+1 problem
